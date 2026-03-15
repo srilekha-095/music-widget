@@ -1,0 +1,6 @@
+@layer base {
+  html,
+  body {
+    background: transparent !important;
+  }
+}
